@@ -1,0 +1,11 @@
+
+ country  happiness_rank_yoy
+--------  ------------------
+Algeria                   36
+Latvia                    28
+Cameroon                  15
+Egypt                     12
+Romania                    9
+
+... 2 more observations (showing 5 of 7)
+

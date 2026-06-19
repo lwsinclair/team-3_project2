@@ -1,0 +1,8 @@
+{
+  "bundle": "t006_yoy_first_last",
+  "source_file": "STAT660-01_f18-team-3_project2_data_preparation.sas",
+  "source_blob_sha": "6e0bf3d9d5b1fe7bba779c24816ef48aaef5028b",
+  "source_commit": "a83dcf48b80488a3ea55151f83833b0388a3641c",
+  "tier": "real_data",
+  "notes": "DATA step BY-group FIRST./LAST. year-over-year change; inline two-year happy_raw sample replaces PROC HTTP/IMPORT prep."
+}

@@ -1,0 +1,30 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA happy_raw
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote happy_raw (8 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=happy_raw
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 8 rows from happy_raw.
+NOTE: Wrote happy_raw (8 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA happy_raw_with_yoy_change
+
+
+NOTE: Read 8 rows from happy_raw.
+NOTE: Wrote happy_raw_with_yoy_change (4 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=happy_raw_with_yoy_change
+
+NOTE: PROC PRINT completed: 4 observations printed, 2 variables

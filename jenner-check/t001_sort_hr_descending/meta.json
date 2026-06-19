@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_sort_hr_descending",
+  "source_file": "STAT660-01_f18-team-3_project2_data_preparation.sas",
+  "source_blob_sha": "6e0bf3d9d5b1fe7bba779c24816ef48aaef5028b",
+  "source_commit": "a83dcf48b80488a3ea55151f83833b0388a3641c",
+  "tier": "real_data",
+  "notes": "PROC SORT descending OUT= ranking of analytic file by happiness_rank_yoy; inline sample replaces over-the-wire prep."
+}

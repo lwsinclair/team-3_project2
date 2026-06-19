@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_means_5num_summary",
+  "source_file": "STAT660-01_f18-team-3_project2_data_analysis_by_AN.sas",
+  "source_blob_sha": "917b36401cd0e75959ee841d9a74626c26ec722c",
+  "source_commit": "a83dcf48b80488a3ea55151f83833b0388a3641c",
+  "tier": "real_data",
+  "notes": "PROC MEANS 5-number summary of gpi and happiness_score; inline analytic-file sample."
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_corr_hdi_lifeexp",
+  "source_file": "STAT660-01_f18-team-3_project2_data_analysis_by_MP.sas",
+  "source_blob_sha": "d35d9d18dc8d3344caa19426e95e53170d9f2b99",
+  "source_commit": "a83dcf48b80488a3ea55151f83833b0388a3641c",
+  "tier": "real_data",
+  "notes": "PROC CORR pearson/spearman/fisher HDI vs life_expectancy; inline analytic-file sample."
+}

@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-19T03:43:42.971972Z",
+  "_captured_run_id": "r_019eddfa2a857012a1c0c5d6bf1607c5",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA cotw_2016_analytic_file",
+    "NOTE: Processing inline DATALINES (10 lines)",
+    "NOTE: Read 10 rows from DATALINES.",
+    "NOTE: Wrote cotw_2016_analytic_file (10 rows, 12 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

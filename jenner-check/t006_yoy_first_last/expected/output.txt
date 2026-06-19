@@ -1,0 +1,8 @@
+
+    country  happiness_rank_yoy  happiness_score_yoy
+-----------  ------------------  -------------------
+Afghanistan                  -1        -0.0601398601
+Denmark                       2        -0.0001328551
+Norway                        0        -0.0031906408
+Togo                          3         0.1634378302
+

@@ -1,0 +1,18 @@
+                         The GLM Procedure                         
+        Dependent Variable: happiness_score Happiness Score        
+
+Source          DF  Sum of Squares  Mean Square   F Value    Pr > F
+--------  --------  --------------  -----------  --------  --------
+gpi              1        33.19074     33.19074     27.20    0.0008
+Error            8         9.76211      1.22026                    
+
+Root MSE           1.10466    R-Square            0.7727
+Adj R-Sq            0.7443
+
+                   Parameter Estimates                   
+
+Parameter    Estimate  Standard Error   t Value  Pr > |t|
+-----------  --------  --------------  --------  --------
+(Intercept)   9.56090         0.86305     11.08    <.0001
+gpi          -1.92602         0.36930     -5.22    0.0008
+

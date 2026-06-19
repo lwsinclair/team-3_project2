@@ -1,0 +1,8 @@
+                                                  The MEANS Procedure
+
+ Variable         Label                  Minimum   Lower Quartile      Median   Upper Quartile     Maximum
+ ---------------------------------------------------------------------------------------------------------
+ gpi              Global Peace Index       1.190            1.333       1.690            3.060       3.810
+ happiness_score  Happiness Score          2.900            3.242       5.905            7.500       7.520
+ ---------------------------------------------------------------------------------------------------------
+

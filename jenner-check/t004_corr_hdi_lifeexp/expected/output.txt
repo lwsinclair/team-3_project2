@@ -1,0 +1,20 @@
+                    The CORR Procedure
+          2 Variables:    Human Development Index   Life Expectancy Rate
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+Human Development Index        10   0.72000   0.23142   7.20000   0.40000   0.95000
+Life Expectancy Rate           10   0.54710   0.31387   5.47100   0.15000   0.86800
+   Pearson Correlation Coefficients, N = 10
+          Prob > |r| under H0: Rho=0
+                 hdilife_expectancy
+--------  --------  --------
+hdi        1.00000   0.94661
+              .       <.0001
+life_expectancy   0.94661   1.00000
+            <.0001      .
+   Spearman Correlation Coefficients, N = 10
+                 hdilife_expectancy
+--------  --------  --------
+hdi        1.00000   0.74772
+life_expectancy   0.74772   1.00000

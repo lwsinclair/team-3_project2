@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-19T03:43:50.352386Z",
+  "_captured_run_id": "r_019eddfa51f576d39f01c26999f3fb48",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA happy_raw",
+    "NOTE: Processing inline DATALINES (8 lines)",
+    "NOTE: Read 8 rows from DATALINES.",
+    "NOTE: Wrote happy_raw (8 rows, 4 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
